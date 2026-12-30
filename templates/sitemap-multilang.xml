@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- sitemap 多语言示例：每个语言版本互指（xhtml:link 的 hreflang 组要与页面 <link rel="alternate" hreflang> 一致，并含 x-default） -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://yourstore.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourstore.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yourstore.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yourstore.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourstore.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourstore.com/"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://yourstore.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourstore.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yourstore.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yourstore.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourstore.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourstore.com/"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+</urlset>

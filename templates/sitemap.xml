@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- sitemap.xml 示例（外贸电商站）：放站点根目录；只列你希望被搜到、可索引的页面；
+     不要把购物车/结账/账户/站内搜索结果放进来；lastmod 改成真实更新日。
+     Shopify 自带 /sitemap.xml（索引型），不用手做；WooCommerce/WordPress 5.5+ 自带 /wp-sitemap.xml。 -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://yourstore.com/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://yourstore.com/collections/best-sellers</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://yourstore.com/products/your-product-name</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yourstore.com/pages/shipping-policy</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.5</priority>
+  </url>
+</urlset>

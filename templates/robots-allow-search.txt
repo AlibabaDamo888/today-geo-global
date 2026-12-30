@@ -1,0 +1,69 @@
+# robots.txt 模板 A：放行 AI 搜索 + 放行训练（最开放）
+# 用法：放到站点根目录 https://你的域名/robots.txt
+# 查询日 2026-12-29；UA token 以各厂商官方文档为准（见 references/vendors.md）
+# 把 Sitemap 的域名换成自己的
+
+# ---- OpenAI ----
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# ---- Google（Google-Extended 是控制 token，不影响 Google 搜索收录）----
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# ---- Anthropic / Claude ----
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# ---- Apple ----
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# ---- Microsoft Bing / Copilot ----
+User-agent: bingbot
+Allow: /
+
+# ---- Perplexity ----
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# ---- Meta ----
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# ---- Amazon ----
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Amzn-SearchBot
+Allow: /
+
+User-agent: Amzn-User
+Allow: /
+
+# ---- Common Crawl ----
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://你的域名/sitemap.xml

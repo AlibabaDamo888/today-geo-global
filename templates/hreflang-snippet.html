@@ -1,0 +1,13 @@
+<!-- 多语言 hreflang 写法：放到 <head> 里；每个语言版本单独一份 robots.txt 不共享，hreflang 必须互相指向（含自身）并带 x-default -->
+<link rel="alternate" hreflang="en" href="https://yourstore.com/products/your-product-name">
+<link rel="alternate" hreflang="de" href="https://yourstore.com/de/products/your-product-name">
+<link rel="alternate" hreflang="fr" href="https://yourstore.com/fr/products/your-product-name">
+<link rel="alternate" hreflang="es" href="https://yourstore.com/es/products/your-product-name">
+<link rel="alternate" hreflang="x-default" href="https://yourstore.com/products/your-product-name">
+
+<!-- 规则（Google 口径）：
+     1) 语言代码用 ISO 639-1，可选加地区：en、en-GB、pt-BR、zh-CN
+     2) 每个版本都要列出这一组里的「所有版本 + 自己」
+     3) x-default 指向默认/通用版本（通常英文）
+     4) 币种不同但语言相同的页面（如 /en-us/ 与 /en-gb/）用 hreflang="en-US" / "en-GB" 区分
+     5) 只在同一组「内容等价」的页面之间互指，别把首页指到别人首页 -->

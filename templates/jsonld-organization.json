@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "YourStore",
+  "alternateName": "YourStore 品牌名",
+  "url": "https://yourstore.com/",
+  "logo": "https://yourstore.com/logo.png",
+  "description": "一句话：卖什么、给谁、有什么不一样",
+  "foundingDate": "2024",
+  "countryOfOrigin": "CN",
+  "sameAs": [
+    "https://www.instagram.com/yourstore",
+    "https://www.facebook.com/yourstore",
+    "https://x.com/yourstore",
+    "https://www.youtube.com/@yourstore"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "support@yourstore.com",
+    "availableLanguage": ["English", "German"]
+  }
+}

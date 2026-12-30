@@ -1,0 +1,31 @@
+# YourStore 站点摘要（llms.txt · 可选，非标准）
+
+> 给 AI 助手看的站点速览：这家店卖什么、卖给谁、怎么发货、去哪查政策。
+> 说明：llms.txt 是社区提议格式（llmstxt.org），不是 W3C/Google 标准；放着没坏处，别把它当收录入口。
+> 用法：改下面每一行，放站点根目录 https://yourstore.com/llms.txt
+
+## 基本信息
+- 品牌：YourStore
+- 一句话：DTC 品牌，主卖 [核心品类]，面向 [目标市场：US / EU / AU / 中东…]
+- 成立年份 / 产地 / 工厂：2024，产地 [城市，国家]
+- 语言 / 币种：English（USD）；支持 [德/法/西…]
+
+## 主要页面
+- [首页](https://yourstore.com/)：品牌定位、主推系列
+- [Best Sellers](https://yourstore.com/collections/best-sellers)
+- [Shipping Policy](https://yourstore.com/pages/shipping-policy)：发货时效、可达国家
+- [Returns & Refunds](https://yourstore.com/pages/returns)：退换政策
+- [About](https://yourstore.com/pages/about)：工厂、材质、认证
+- [Contact](https://yourstore.com/pages/contact)：邮箱
+
+## 主推产品
+- [产品 A](https://yourstore.com/products/product-a)：一句话卖点 + 价格 + 材质
+- [产品 B](https://yourstore.com/products/product-b)
+
+## 选购常见问题
+- 能发货到哪些国家？→ 见 Shipping Policy
+- 材质/认证？→ 见 About
+- 怎么退换？→ 见 Returns
+
+## 可选
+- [完整产品列表（sitemap）](https://yourstore.com/sitemap.xml)
